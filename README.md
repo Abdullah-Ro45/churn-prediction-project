@@ -22,10 +22,3 @@ By analyzing behavioral and demographic metrics—such as tenure, monthly charge
 * **Data Manipulation:** Pandas, NumPy
 * **Data Visualization:** Plotly (`plotly.express`, `plotly.graph_objects`)
 * **Web Deployment:** Streamlit, Streamlit Community Cloud
-
-## 🚀 How to Run Locally
-
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/your-username/churn-prediction-project.git](https://github.com/your-username/churn-prediction-project.git)
-   cd churn-prediction-project
